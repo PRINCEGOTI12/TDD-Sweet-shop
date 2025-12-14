@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f6f8fa;
+}
+
+.container {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 12px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav button {
+  margin-left: 8px;
+}
+
+.card {
+  background: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  margin: 8px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.error {
+  color: #b00020;
+}
+
+input {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  width: 100%;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* Register layout styles */
+
+.register-form {
+  max-width: 640px;
+  margin: 16px auto;
+}
+
+.register-form .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: end;
+}
+
+.register-form .field {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form .label-text {
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.register-form .actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.register-form .primary {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+@media (max-width: 520px) {
+  .register-form .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .register-form .actions {
+    justify-content: stretch;
+  }
+}
